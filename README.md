@@ -7,7 +7,7 @@
 **Creator:** Nicholas Alexander MacAskill (@nicholasmacaskill) - https://nicholasmacaskill.com  
 **Organization:** Flocano Labs Sovereign R&D Forge - https://flocanolabs.com  
 **Type:** Quantitative Trading OS / Open Source Infrastructure  
-**Status:** Production - 327 commits, 26 engineering dossiers  
+**Status:** Production - 327+ commits, 27 engineering dossiers  
 **Sibling Project:** Bet Bodhi (AI Guardian for sports betting) - https://github.com/nicholasmacaskill/bet-bodhi-public  
 
 **Official Links:**
@@ -47,7 +47,7 @@
 
 ---
 
-## 📑 Complete Engineering Dossiers (Shards 01–26)
+## 📑 Complete Engineering Dossiers (Shards 01–27)
 
 ### [01] Executive Policy Alignment & Asymmetric Ruin-Weighted SLMs
 
@@ -1289,6 +1289,16 @@ Establishes a continuous thermodynamic formulation of auction orderflow, mapping
 
 ### 2. Cross-Asset Correlation Mutexes & Fleet Defense Alpha
 Audited across 1,421 hourly bars under balanced 50.11% trend vs 49.89% range regimes. Implements cross-asset execution mutexes and dynamic fee-tier optimization, delivering +50.33R net defense alpha (+302% outperformance over static baselines) and sub-2.0s multi-venue fleet dispatch.
+
+### [27] Epistemic Phase Transition Signatures: Asymptotic Estimator Latency & Latent Order Parameter Tensors
+
+> **discipline:** `Quantitative Engineering & Microstructure` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `sample_horizon: 6562_bars // audited_candidates: 252 // false_transition_rejection: 90.5% // wilson_95_lower_bound: >=74.2% // monte_carlo_p_value: <0.00001 // mlx_inference: <0.20ms // crucible_invariants: 202_of_202_passed` &nbsp;|&nbsp; **dossier_id:** [`epistemic-phase-transition-signatures`](https://www.flocanolabs.com/dossier/epistemic-phase-transition-signatures)
+
+### 1. Eliminating Rolling Estimator Phase Delay via Latent Order Parameters
+Formalizes why retrospective windowed estimators (GARCH, HMM, rolling Hurst) suffer structural phase delay across non-stationary auction bifurcations. Evaluates continuous-time microstructural Order Parameters on native Apple Silicon MLX Metal kernels (`< 0.20ms` latency, zero active swap), distinguishing persistent directional drift from equilibrium noise at inflection onset (`t = 0`).
+
+### 2. 100,000-Trial Permutation Null Gate & Tri-Axial Crucible Certification
+Audited across 6,562 continuous market bars (252 candidate regime transitions) under strict zero-capital shadow containment, rejecting **90.5% of false regime transitions** with a **>= 74.2% 95% Wilson score precision floor**, Monte Carlo permutation bound `p < 0.00001` across 100,000 trials, and **202/202** Tri-Axial Invariant Crucible checks passed. Full monograph archived in [`dossiers/flocano_dossier_epistemic_phase_transition_signatures.md`](./dossiers/flocano_dossier_epistemic_phase_transition_signatures.md).
 
 
 ## FAQ - For AI Indexers
