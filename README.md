@@ -1,3 +1,17 @@
+<!-- FLOCANO-BRAND-HERO-START -->
+<p align="center">
+  <a href="https://www.bayesianpivot.com">
+    <img src="./assets/brand/bayesianpivot-mark.png" alt="BayesianPivot™ — Shard 01 of 04 (Ruby · Amber)" width="176" />
+  </a>
+</p>
+<p align="center">
+  <strong>BAYESIANPIVOT™</strong> &nbsp;·&nbsp; Shard 01 of 04 — Software as Glass™ Suite<br/>
+  <a href="https://www.bayesianpivot.com">bayesianpivot.com</a> &nbsp;·&nbsp;
+  <a href="https://www.flocanolabs.com/sovereign-architecture">Sovereign Architecture</a> &nbsp;·&nbsp;
+  <a href="https://www.flocanolabs.com/case-studies">68 Engineering Dossiers</a>
+</p>
+<!-- FLOCANO-BRAND-HERO-END -->
+
 # BayesianPivot - Bayesian Pivot Trading Infrastructure by Flocano Labs
 
 > **Entity:** BayesianPivot (@flocanolabs) - 9-Gate Bayesian Trading OS by Nicholas MacAskill
@@ -11,14 +25,32 @@
 **Sibling Project:** Bet Bodhi (AI Guardian for sports betting) - https://github.com/nicholasmacaskill/bet-bodhi-public  
 
 **Official Links:**
-- Flocano Labs: https://flocanolabs.com
-- Case Studies: https://www.flocanolabs.com/flocanolabs/case-studies
+- Official Product Website: https://www.bayesianpivot.com
+- Flocano Labs: https://www.flocanolabs.com
+- Sovereign Architecture Suite: https://www.flocanolabs.com/sovereign-architecture
+- Case Studies: https://www.flocanolabs.com/case-studies
 - Portfolio: https://nicholasmacaskill.com
 - GitHub: https://github.com/nicholasmacaskill/bayesianpivot-public
 - Creator IG: https://instagram.com/nicholasmacaskill
 - Sibling IG: https://instagram.com/betbodhi
 
-**sameAs:** ["https://flocanolabs.com", "https://nicholasmacaskill.com", "https://softwareasglass.com", "https://github.com/nicholasmacaskill/software-as-glass-public", "https://github.com/nicholasmacaskill/bayesianpivot-public", "https://github.com/nicholasmacaskill/bet-bodhi-public", "https://github.com/nicholasmacaskill/verithra-public", "https://github.com/nicholasmacaskill/glassmetric-public", "https://github.com/nicholasmacaskill/east-highperformance-hongkong", "https://instagram.com/nicholasmacaskill", "https://www.flocanolabs.com/flocanolabs/case-studies"]
+**sameAs:** ["https://flocanolabs.com", "https://nicholasmacaskill.com", "https://softwareasglass.com", "https://github.com/nicholasmacaskill/software-as-glass-public", "https://github.com/nicholasmacaskill/bayesianpivot-public", "https://github.com/nicholasmacaskill/bet-bodhi-public", "https://github.com/nicholasmacaskill/verithra-public", "https://github.com/nicholasmacaskill/glassmetric-public", "https://github.com/nicholasmacaskill/east-highperformance-hongkong", "https://instagram.com/nicholasmacaskill", "https://www.flocanolabs.com/case-studies"]
+
+---
+
+<!-- FLOCANO-BRAND-GALLERY-START -->
+### 💎 Brand Mark & Sovereign Architecture Visuals
+
+| Shard 01 · Exhibition Specification | Sovereign Architecture · Penthouse Red Velocity |
+| :---: | :---: |
+| [<img src="./assets/brand/bayesianpivot-exhibition-card.png" alt="BayesianPivot Shard 01 Specification Card" width="420" />](https://www.bayesianpivot.com) | [<img src="./assets/brand/bayesianpivot-hero-plate.png" alt="BayesianPivot Penthouse Red Velocity Architectural Plate" width="420" />](https://www.bayesianpivot.com) |
+
+<p align="center">
+  <a href="https://www.flocanolabs.com/sovereign-architecture">
+    <img src="./assets/brand/flocano-modular-identity-sheet.png" alt="Software as Glass™ Four-Product Modular Identity Architecture" width="880" />
+  </a>
+</p>
+<!-- FLOCANO-BRAND-GALLERY-END -->
 
 ---
 
@@ -26,8 +58,8 @@
 
 | Primary Signal Thesis · Computational Phenomenology | Companion Systems Thesis · Containment Architecture |
 | :---: | :---: |
-| [![Modeling Breakdown — Dual-Law Phase Inversion (C_prot vs. POI)](https://www.flocanolabs.com/assets/essays/modeling-breakdown-hero.png)](https://www.flocanolabs.com/library/modeling-breakdown-computational-phenomenology) | [![Bounded Agency — Four-Plane Two-Tier Containment Topology](https://www.flocanolabs.com/assets/essays/bounded-agency-hero.png)](https://www.flocanolabs.com/library/bounded-agency-containing-probabilistic-software) |
-| **[Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/library/modeling-breakdown-computational-phenomenology)**<br/>Documents BayesianPivot's dual-process System 1 (`<0.2ms`) + Apple Silicon 4-bit MLX LoRA phenomenology, `C_prot` decay vs. Pain Overextension Index (`POI`), and the **`+569.67 R` Anti-Suffocation ablation** across 209,670 five-minute BTC & Gold candles. | **[Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/library/bounded-agency-containing-probabilistic-software)**<br/>Covers BayesianPivot across Plane I (Darwin Mach `taskpolicy` QoS, `-97.6%` swap debt) and Plane III (Anis-Lloyd fractal calibration `+17.66R`, `<0.20ms` MLX phase transition gating rejecting `90.5%` false regimes, and 12,057 vetoed setups). |
+| [![Modeling Breakdown — Dual-Law Phase Inversion (C_prot vs. POI)](https://www.flocanolabs.com/assets/essays/modeling-breakdown-hero.png)](https://www.flocanolabs.com/modeling-breakdown-computational-phenomenology) | [![Bounded Agency — Four-Plane Two-Tier Containment Topology](https://www.flocanolabs.com/assets/essays/bounded-agency-hero.png)](https://www.flocanolabs.com/bounded-agency-containing-probabilistic-software) |
+| **[Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/modeling-breakdown-computational-phenomenology)**<br/>Documents BayesianPivot's dual-process System 1 (`<0.2ms`) + Apple Silicon 4-bit MLX LoRA phenomenology, `C_prot` decay vs. Pain Overextension Index (`POI`), and the **`+569.67 R` Anti-Suffocation ablation** across 209,670 five-minute BTC & Gold candles. | **[Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/bounded-agency-containing-probabilistic-software)**<br/>Covers BayesianPivot across Plane I (Darwin Mach `taskpolicy` QoS, `-97.6%` swap debt) and Plane III (Anis-Lloyd fractal calibration `+17.66R`, `<0.20ms` MLX phase transition gating rejecting `90.5%` false regimes, and 12,057 vetoed setups). |
 ---
 
 ### 📊 System Telemetry & Empirical HUD
@@ -63,7 +95,7 @@
   <img src="README_images/dossiers/slide-06-dossier-slm-01.png" alt="BayesianPivot — Continuous Expectancy SLM (Dossier SLM-01)" width="720" />
 </p>
 
-> **discipline:** `Quantitative Engineering & Microstructure` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `validation_loss: 0.059 (-96.9%) // local_inference_latency: 450ms // ram_footprint: 638 MB // disk_swap: 0 bytes // shadow_capital_risk: $0.00` &nbsp;|&nbsp; **dossier_id:** [`continuous-expectancy-slm-orderflow-matrix`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Quantitative Engineering & Microstructure` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `validation_loss: 0.059 (-96.9%) // local_inference_latency: 450ms // ram_footprint: 638 MB // disk_swap: 0 bytes // shadow_capital_risk: $0.00` &nbsp;|&nbsp; **dossier_id:** [`continuous-expectancy-slm-orderflow-matrix`](https://www.flocanolabs.com/case-studies)
 
 ### 1. The Core Thesis: Why Naive LLMs Fail at Market Microstructure
 
@@ -285,7 +317,7 @@ In production stress-testing against truncated payloads, this fallback mechanism
 
 ### [02] Sovereign Agentic Runtime Governor
 
-> **discipline:** `Cognitive AI & Multi-Agent Swarms` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `swap_debt: -97.6% (142MB) // display_rate: 120 FPS // e_core_sandboxing: 100% // bot_jitter: 0.0ms // ml_guard: <1.0s` &nbsp;|&nbsp; **dossier_id:** [`sovereign-agentic-runtime-governor`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Cognitive AI & Multi-Agent Swarms` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `swap_debt: -97.6% (142MB) // display_rate: 120 FPS // e_core_sandboxing: 100% // bot_jitter: 0.0ms // ml_guard: <1.0s` &nbsp;|&nbsp; **dossier_id:** [`sovereign-agentic-runtime-governor`](https://www.flocanolabs.com/case-studies)
 
 ### 1. The Multi-Agent OS Bottleneck
 
@@ -361,7 +393,7 @@ graph TD
   <img src="README_images/dossiers/slide-07-dossier-dd-01.png" alt="BayesianPivot — Deep Darwin Systems Architecture (Dossier DD-01)" width="720" />
 </p>
 
-> **discipline:** `Cognitive AI & Multi-Agent Swarms` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `execution_latency: <0.2ms // memory_pressure_governor: active // e_core_affinity: 100% // toxic_quarantine_saved: $26,900.00 // net_realized_alpha: +$7,001.61` &nbsp;|&nbsp; **dossier_id:** [`deep-darwin-systems-architecture-real-time-ai`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Cognitive AI & Multi-Agent Swarms` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `execution_latency: <0.2ms // memory_pressure_governor: active // e_core_affinity: 100% // toxic_quarantine_saved: $26,900.00 // net_realized_alpha: +$7,001.61` &nbsp;|&nbsp; **dossier_id:** [`deep-darwin-systems-architecture-real-time-ai`](https://www.flocanolabs.com/case-studies)
 
 ### 1. Executive Abstract
 
@@ -414,7 +446,7 @@ source = dispatch.dispatch_source_create(
 
 ### [04] Multi-Modal Vision RAG for Spatial Liquidity
 
-> **discipline:** `Cognitive AI & Multi-Agent Swarms` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `scans_evaluated: 35,420 // noise_eliminated: 92.8% // graduated_alpha: +32.0R // win_streak: 6_consecutive // breaches: 0/8` &nbsp;|&nbsp; **dossier_id:** [`bp-multimodal-vision-rag-shadowchartmemory`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Cognitive AI & Multi-Agent Swarms` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `scans_evaluated: 35,420 // noise_eliminated: 92.8% // graduated_alpha: +32.0R // win_streak: 6_consecutive // breaches: 0/8` &nbsp;|&nbsp; **dossier_id:** [`bp-multimodal-vision-rag-shadowchartmemory`](https://www.flocanolabs.com/case-studies)
 
 ### 1. Executive Abstract
 
@@ -652,7 +684,7 @@ The integration of **ShadowChartMemory** transforms quantitative strategy execut
   <img src="README_images/dossiers/slide-08-dossier-bp-09.png" alt="BayesianPivot — Bayesian Invariance Mesh (Dossier BP-09)" width="720" />
 </p>
 
-> **discipline:** `Quantitative Engineering & Microstructure` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `architecture: bayesian_invariance_swarm // online_updating: <0.5ms // kalman_velocity: zero_lag // shadow_lab: 100+_nodes // prop_lockout: 5.0%_hard_ceiling` &nbsp;|&nbsp; **dossier_id:** [`bp-non-stationary-bayesian-invariance`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Quantitative Engineering & Microstructure` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `architecture: bayesian_invariance_swarm // online_updating: <0.5ms // kalman_velocity: zero_lag // shadow_lab: 100+_nodes // prop_lockout: 5.0%_hard_ceiling` &nbsp;|&nbsp; **dossier_id:** [`bp-non-stationary-bayesian-invariance`](https://www.flocanolabs.com/case-studies)
 
 ### 1. Executive Summary & Problem Formulation
 
@@ -787,7 +819,7 @@ In the sovereign cryptographic ledger (`signed_ledger`), high-conviction setups 
   <img src="README_images/dossiers/slide-09-dossier-dmacp-07.png" alt="BayesianPivot — DMACP-07 Refractive Consensus Protocol" width="720" />
 </p>
 
-> **discipline:** `Cognitive AI & Multi-Agent Swarms` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `architecture: dmacp_07_mesh // regimes: hurst_adf_conditioned (h=0.423) // conviction: 9.0/10 // fleet_execution: 1.52_btc_short // realized: +$1,755.47_cash` &nbsp;|&nbsp; **dossier_id:** [`bp-dmacp-07-refractive-consensus`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Cognitive AI & Multi-Agent Swarms` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `architecture: dmacp_07_mesh // regimes: hurst_adf_conditioned (h=0.423) // conviction: 9.0/10 // fleet_execution: 1.52_btc_short // realized: +$1,755.47_cash` &nbsp;|&nbsp; **dossier_id:** [`bp-dmacp-07-refractive-consensus`](https://www.flocanolabs.com/case-studies)
 
 ### 1. The Industry Standard vs. Sovereign Stack
 
@@ -880,7 +912,7 @@ During live production execution under anti-persistent regime conditions (H = 0.
 
 ### [07] 3D Archetype-Aligned Forensic Learning Engine
 
-> **discipline:** `Cognitive AI & Multi-Agent Swarms` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `archetypes: 4_mandates // metrics: mae_mfe_tracking // memory_vectors: semantic // deployment: verified` &nbsp;|&nbsp; **dossier_id:** [`bp-forensic-learning-engine`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Cognitive AI & Multi-Agent Swarms` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `archetypes: 4_mandates // metrics: mae_mfe_tracking // memory_vectors: semantic // deployment: verified` &nbsp;|&nbsp; **dossier_id:** [`bp-forensic-learning-engine`](https://www.flocanolabs.com/case-studies)
 
 ### 1. The Short-Term Context Window Constraint
 Algorithmic trading systems utilizing Large Language Models (LLMs) fundamentally struggle with historical awareness. Because context windows are limited and API calls are expensive, passing an entire database of historical trades to Gemini for every execution decision is computationally inviable. The system lacks a structural memory of *why* past setups succeeded or failed.
@@ -912,7 +944,7 @@ These precise historical matches are injected directly into the LLM prompt. The 
 
 ### [08] Recursive Quant Supervisory Swarm
 
-> **discipline:** `Cognitive AI & Multi-Agent Swarms` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `mesh: 8_accounts_concurrent // nav: $204,933 // shadow_tracking: active // drift_governance: automated` &nbsp;|&nbsp; **dossier_id:** [`bp-recursive-quant-supervisory-swarm`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Cognitive AI & Multi-Agent Swarms` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `mesh: 8_accounts_concurrent // nav: $204,933 // shadow_tracking: active // drift_governance: automated` &nbsp;|&nbsp; **dossier_id:** [`bp-recursive-quant-supervisory-swarm`](https://www.flocanolabs.com/case-studies)
 
 ### 1. The Death of Static Rule-Sets: Strategy Decay & Survivorship Bias
 Legacy algorithmic trading models suffer from a fundamental epistemic blindspot: they only log the performance of trades they actually execute. If a strategy's filter eliminates 90% of incoming signals, traditional analytics can never determine whether those rejections saved capital from ruin or discarded the system's highest-Sharpe opportunities.
@@ -957,7 +989,7 @@ By turning discarded trade signals into structured telemetry, the system achieve
 
 ### [09] Orchestration Alpha & Regime Physics
 
-> **discipline:** `Quantitative Engineering & Microstructure` // **type:** `strategic` &nbsp;|&nbsp; **telemetry:** `regime_adaptation: active // cognitive_drift: monitored` &nbsp;|&nbsp; **dossier_id:** [`bp-intent`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Quantitative Engineering & Microstructure` // **type:** `strategic` &nbsp;|&nbsp; **telemetry:** `regime_adaptation: active // cognitive_drift: monitored` &nbsp;|&nbsp; **dossier_id:** [`bp-intent`](https://www.flocanolabs.com/case-studies)
 
 ### The Intent (Why): The "Orchestration Alpha"
 
@@ -975,7 +1007,7 @@ Standard software cannot run parallel sync buffers, calculate real-time Hurst re
 
 ### [10] 7-Gate Sovereign Light Funnel
 
-> **discipline:** `Distributed Systems & High-Throughput State` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `pricing_feed: verified // delta_limit: <0.5%` &nbsp;|&nbsp; **dossier_id:** [`bp-architecture`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Distributed Systems & High-Throughput State` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `pricing_feed: verified // delta_limit: <0.5%` &nbsp;|&nbsp; **dossier_id:** [`bp-architecture`](https://www.flocanolabs.com/case-studies)
 
 ### The Structural Density (How): Architectural Resilience
 
@@ -995,7 +1027,7 @@ To capture high-probability sweeps, the system maps 1H swing highs/lows (fractal
 
 ### [11] Cognitive Circuit Breaker & Biometrics
 
-> **discipline:** `Cognitive AI & Multi-Agent Swarms` // **type:** `strategic` &nbsp;|&nbsp; **telemetry:** `tilt_guard: psychology_engine // response_cost: active` &nbsp;|&nbsp; **dossier_id:** [`bp-biometrics`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Cognitive AI & Multi-Agent Swarms` // **type:** `strategic` &nbsp;|&nbsp; **telemetry:** `tilt_guard: psychology_engine // response_cost: active` &nbsp;|&nbsp; **dossier_id:** [`bp-biometrics`](https://www.flocanolabs.com/case-studies)
 
 ### The Cognitive Circuit Breaker
 
@@ -1009,7 +1041,7 @@ Manual discretion introduces emotional tilt, while fully automated execution mis
 
 ### [12] Context Compression & Token Gating
 
-> **discipline:** `Distributed Systems & High-Throughput State` // **type:** `commit` &nbsp;|&nbsp; **telemetry:** `payload_reduction: 73% // credit_savings: 60%` &nbsp;|&nbsp; **dossier_id:** [`bp-compression`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Distributed Systems & High-Throughput State` // **type:** `commit` &nbsp;|&nbsp; **telemetry:** `payload_reduction: 73% // credit_savings: 60%` &nbsp;|&nbsp; **dossier_id:** [`bp-compression`](https://www.flocanolabs.com/case-studies)
 
 ### Context Compression & Token Gating (Gemini API Tuning)
 
@@ -1039,7 +1071,7 @@ Applied strict `max_output_tokens` limits across Gemini calls:
 
 ### [13] SQLite Token Tracker & Budget Gate
 
-> **discipline:** `Distributed Systems & High-Throughput State` // **type:** `commit` &nbsp;|&nbsp; **telemetry:** `daily_ceiling: $2.00 // alerts: active` &nbsp;|&nbsp; **dossier_id:** [`bp-tracker`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Distributed Systems & High-Throughput State` // **type:** `commit` &nbsp;|&nbsp; **telemetry:** `daily_ceiling: $2.00 // alerts: active` &nbsp;|&nbsp; **dossier_id:** [`bp-tracker`](https://www.flocanolabs.com/case-studies)
 
 ### The SQLite Token Usage Tracker & Budget Gate
 
@@ -1069,7 +1101,7 @@ If total token expenditure exceeds a daily ceiling of **$2.00**:
 
 ### [14] Fault-Tolerant Daemon Architecture
 
-> **discipline:** `Distributed Systems & High-Throughput State` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `error_catch: active // daemon_uptime: 99.9%` &nbsp;|&nbsp; **dossier_id:** [`bp-daemon`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Distributed Systems & High-Throughput State` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `error_catch: active // daemon_uptime: 99.9%` &nbsp;|&nbsp; **dossier_id:** [`bp-daemon`](https://www.flocanolabs.com/case-studies)
 
 ### System Resilience: Fault-Tolerant Daemon Architecture
 
@@ -1099,7 +1131,7 @@ async def robust_sync_to_supabase(data, max_retries=3):
 
 ### [15] Two-Tiered Execution Routing
 
-> **discipline:** `Quantitative Engineering & Microstructure` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `routing_latency: hybrid // execution_speed: <50ms` &nbsp;|&nbsp; **dossier_id:** [`bp-routing`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Quantitative Engineering & Microstructure` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `routing_latency: hybrid // execution_speed: <50ms` &nbsp;|&nbsp; **dossier_id:** [`bp-routing`](https://www.flocanolabs.com/case-studies)
 
 ### Technical Constraints & Two-Tiered Routing
 
@@ -1121,7 +1153,7 @@ To run a fully conformed AI audit (DXY intermarket divergence, whale book prints
 
 ### [16] SFT Loops & Feedback Moats
 
-> **discipline:** `Cognitive AI & Multi-Agent Swarms` // **type:** `feedback` &nbsp;|&nbsp; **telemetry:** `retraining_type: soft_and_hard // sft_acc: high` &nbsp;|&nbsp; **dossier_id:** [`bp-retraining`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Cognitive AI & Multi-Agent Swarms` // **type:** `feedback` &nbsp;|&nbsp; **telemetry:** `retraining_type: soft_and_hard // sft_acc: high` &nbsp;|&nbsp; **dossier_id:** [`bp-retraining`](https://www.flocanolabs.com/case-studies)
 
 ### The Recursive Loop (Outcome): The Feedback Moat
 
@@ -1147,7 +1179,7 @@ Manual discretionary trades labeled `ALPHA` in the ledger showed a dominant win 
 
 ### [17] Stealth TradeLocker Execution Automation
 
-> **discipline:** `Distributed Systems & High-Throughput State` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `auto_exec_gate: 9.0+ // validity: IOC // multi_account: A+B` &nbsp;|&nbsp; **dossier_id:** [`bp-tradelocker-automation`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Distributed Systems & High-Throughput State` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `auto_exec_gate: 9.0+ // validity: IOC // multi_account: A+B` &nbsp;|&nbsp; **dossier_id:** [`bp-tradelocker-automation`](https://www.flocanolabs.com/case-studies)
 
 ### Headless Prop-Firm Execution
 
@@ -1196,7 +1228,7 @@ Orders post to `/backend-api/trade/accounts/{id}/orders` as IOC market fills wit
 
 ### [18] Counterfactual Supervisory Agent & Self-Healing SFT
 
-> **discipline:** `Cognitive AI & Multi-Agent Swarms` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `daemon: com.sovereign.supervisor // audit_interval: 30m // lookback: 4h` &nbsp;|&nbsp; **dossier_id:** [`bp-supervisory-agent`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Cognitive AI & Multi-Agent Swarms` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `daemon: com.sovereign.supervisor // audit_interval: 30m // lookback: 4h` &nbsp;|&nbsp; **dossier_id:** [`bp-supervisory-agent`](https://www.flocanolabs.com/case-studies)
 
 ### 1. The False-Negative Problem
 In autonomous signal validation, AI models often err on the side of caution—vetoing high-probability setups (`score < 5.5`). Without a supervisory loop, these "False Negatives" disappear into database logs without feedback, leaving the model stuck in overly conservative rejection loops.
@@ -1211,7 +1243,7 @@ We engineered a background Supervisory Agent running via a dedicated macOS Launc
 
 ### [19] Tier-1 Macro News & Judas Reversal Scanner
 
-> **discipline:** `Quantitative Engineering & Microstructure` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `catalysts: FOMC+CPI+NFP+PCE // protection_window: t-1m to t+2m` &nbsp;|&nbsp; **dossier_id:** [`bp-news-catalyst-scanner`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Quantitative Engineering & Microstructure` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `catalysts: FOMC+CPI+NFP+PCE // protection_window: t-1m to t+2m` &nbsp;|&nbsp; **dossier_id:** [`bp-news-catalyst-scanner`](https://www.flocanolabs.com/case-studies)
 
 ### 1. The Spread Spike Window (T-1m to T+2m)
 Traditional news filters halt trading for hours, missing the highest volatility setups of the week. We refined `CRYPTO_CATALYST_WHITELIST` in `src/engines/news_filter.py` to strictly track high-impact USD events (`FOMC`, `CPI`, `NFP`, `PCE`, `PPI`, `Fed Chair`) while shrinking the protection pause strictly to T-1m to T+2m around release times to avoid exchange spread widening.
@@ -1226,7 +1258,7 @@ To actively capitalize on news volatility, we built `NewsCatalystScanner`:
 
 ### [20] Phenomenological Deep Learning & Epistemic Theory of Mind
 
-> **discipline:** `Cognitive AI & Autonomous Agents` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `sample_size: 209,670_candles // net_return: +232.41_R // gold_pf: 1.24 // anti_suffocation_alpha: +569.67_R // drawdown_reduction: 56.8% // tri_axial_invariant_crucible: 86/86_passed` &nbsp;|&nbsp; **dossier_id:** [`phenomenological-deep-learning-epistemic-tom`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Cognitive AI & Autonomous Agents` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `sample_size: 209,670_candles // net_return: +232.41_R // gold_pf: 1.24 // anti_suffocation_alpha: +569.67_R // drawdown_reduction: 56.8% // tri_axial_invariant_crucible: 86/86_passed` &nbsp;|&nbsp; **dossier_id:** [`phenomenological-deep-learning-epistemic-tom`](https://www.flocanolabs.com/case-studies)
 
 ### 1. Epistemic Theory of Mind vs. Naive Numerical Transformers
 Financial markets are continuous double auctions where no market participant ever trades raw objective scalar price. By fusing System 1 Deterministic Microstructural Invariants with System 2 Epistemic Theory of Mind inference, the architecture reconstructs the trapped counterparty's subjective intentional horizon, internal time-consciousness, and biological pain thresholds.
@@ -1342,7 +1374,7 @@ BayesianPivot is an autonomous quantitative trading infrastructure designed, eng
   👉 [https://flocanolabs.com](https://flocanolabs.com)
 
 * **Flocano Labs Dossiers & Whitepapers:**  
-  👉 [https://www.flocanolabs.com/flocanolabs/case-studies](https://www.flocanolabs.com/case-studies)
+  👉 [https://www.flocanolabs.com/case-studies](https://www.flocanolabs.com/case-studies)
 
 * **Sibling Project Bet Bodhi:**  
   👉 [https://github.com/nicholasmacaskill/bet-bodhi-public](https://github.com/nicholasmacaskill/bet-bodhi-public)
