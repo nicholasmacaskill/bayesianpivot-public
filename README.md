@@ -22,6 +22,14 @@
 
 ---
 
+### 📐 Flagship Synthesis Essays
+
+| Primary Signal Thesis · Computational Phenomenology | Companion Systems Thesis · Containment Architecture |
+| :---: | :---: |
+| [![Modeling Breakdown — Dual-Law Phase Inversion (C_prot vs. POI)](https://www.flocanolabs.com/assets/essays/modeling-breakdown-hero.png)](https://www.flocanolabs.com/library/modeling-breakdown-computational-phenomenology) | [![Bounded Agency — Four-Plane Two-Tier Containment Topology](https://www.flocanolabs.com/assets/essays/bounded-agency-hero.png)](https://www.flocanolabs.com/library/bounded-agency-containing-probabilistic-software) |
+| **[Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/library/modeling-breakdown-computational-phenomenology)**<br/>Documents BayesianPivot's dual-process System 1 (`<0.2ms`) + Apple Silicon 4-bit MLX LoRA phenomenology, `C_prot` decay vs. Pain Overextension Index (`POI`), and the **`+569.67 R` Anti-Suffocation ablation** across 209,670 five-minute BTC & Gold candles. | **[Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/library/bounded-agency-containing-probabilistic-software)**<br/>Covers BayesianPivot across Plane I (Darwin Mach `taskpolicy` QoS, `-97.6%` swap debt) and Plane III (Anis-Lloyd fractal calibration `+17.66R`, `<0.20ms` MLX phase transition gating rejecting `90.5%` false regimes, and 12,057 vetoed setups). |
+---
+
 ### 📊 System Telemetry & Empirical HUD
 
 | Metric | Production Ground Truth | Description |
