@@ -34,7 +34,7 @@
 - Creator IG: https://instagram.com/nicholasmacaskill
 - Sibling IG: https://instagram.com/betbodhi
 
-**sameAs:** ["https://flocanolabs.com", "https://nicholasmacaskill.com", "https://softwareasglass.com", "https://github.com/nicholasmacaskill/software-as-glass-public", "https://github.com/nicholasmacaskill/bayesianpivot-public", "https://github.com/nicholasmacaskill/bet-bodhi-public", "https://github.com/nicholasmacaskill/verithra-public", "https://github.com/nicholasmacaskill/glassmetric-public", "https://github.com/nicholasmacaskill/east-highperformance-hongkong", "https://instagram.com/nicholasmacaskill", "https://www.flocanolabs.com/case-studies"]
+**sameAs:** ["https://flocanolabs.com", "https://nicholasmacaskill.com", "https://softwareasglass.com", "https://github.com/nicholasmacaskill/software-as-glass-public", "https://github.com/nicholasmacaskill/bayesianpivot-public", "https://github.com/nicholasmacaskill/bet-bodhi-public", "https://github.com/nicholasmacaskill/verithra-public", "https://github.com/nicholasmacaskill/glassmetric-public", "https://instagram.com/nicholasmacaskill", "https://www.flocanolabs.com/case-studies"]
 
 ---
 
@@ -1382,3 +1382,13 @@ BayesianPivot is an autonomous quantitative trading infrastructure designed, eng
 ---
 
 *ALL RIGHTS RESERVED FLOCANO LABS LLC USA (NM #7829104)*
+
+---
+
+<!-- FLOCANO-DISCLOSURE-START -->
+### ⚖️ Proprietary Trading & Empirical Performance Disclosure
+
+> **Internal Proprietary Software & Non-Advisory Notice:**
+> 1. **Proprietary Execution & Non-Solicitation:** BayesianPivot is private proprietary trading and quantitative research software owned and operated solely by **Flocano Labs LLC** (New Mexico Domestic LLC, Charter #7829104) for internal accounts. Flocano Labs LLC is not a registered investment adviser, broker-dealer, or commodity trading advisor, accepts no third-party capital or managed accounts, and makes no offer, recommendation, or solicitation of any financial instrument or strategy.
+> 2. **Historical, Simulated & Shadow Telemetry:** All reported ablations, historical replays, crucible metrics, and shadow-lab benchmarks reflect retrospective or simulated empirical evaluations under specific market conditions and have inherent limitations. Past or simulated performance does not guarantee future results. Trading foreign exchange, metals, futures, and digital assets involves substantial risk of loss.
+<!-- FLOCANO-DISCLOSURE-END -->
