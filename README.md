@@ -83,7 +83,7 @@
 * **Distributed Systems & High-Throughput State**
 
 ### 🛠️ Unified Technology Stack
-`5-Pillar Order Flow Matrix` • `50ms Fast Math Engine` • `7-Gate Validator` • `AIPermissionMap` • `AIValidator` • `ATR Stop Buffers` • `ATR Volatility Windows` • `Anti-Flagging Routing` • `Apple HealthKit` • `Apple Silicon E-Core Affinity` • `Apple Silicon M4 GPU` • `Apple Silicon P/E-Cores` • `Asymmetric Ruin Invariant Enforcement` • `Asynchronous LLM Validator` • `Automated Financial Ceilings` • `Bayesian Regimes` • `Biometric Psychometrics` • `Browser Fingerprint Emulation` • `CCXT` • `Champion vs Challenger Shadow Lab` • `ChampionChallengerLab` • `Cost Guardrails` • `Counterfactual Shadow Auditing` • `CounterfactualTracker` • `Darwin Mach taskpolicy` • `Darwin libdispatch` • `Drawdown Throttling` • `Dual Pricing Feeds` • `Episodic Multi-Modal RAG` • `Few-Shot Optimization` • `Fractal Sweep Detection` • `Fractional Brownian Physics` • `Gemini 1.5 Pro SFT` • `Gemini 1.5 Pro Vision` • `Gemini 2.5 Flash` • `Gemini 2.5 Flash Vision` • `Gemini 2.5 Multi-Modal Vision` • `Gemini API` • `HRV Stress Tracking` • `Hurst Exponent` • `Hurst Exponent Chaos Gate` • `Hybrid Execution Routing` • `In-Context Few-Shot RAG` • `In-Context RAG` • `JSONL SFT` • `JSONL SFT Datasets` • `Judas Reversal Engine` • `LaunchAgent Watchdog` • `LoRA (Rank 8 / Alpha 16)` • `MAE/MFE Telemetry` • `MLX-LM Unified Memory` • `Market Regime Detection` • `Model Weight Calibration` • `Multi-Account Order Dispatch` • `Multi-Broker Mesh` • `MultiAccountFunnelManager` • `Network Resiliency` • `NewsCatalystScanner` • `NewsFilter` • `NumPy` • `Online Beta-Binomial Updating` • `Predictive ML Throttling` • `Prompt Context Compression` • `Prop Guardian` • `Prop Risk Governance` • `Python 3.11` • `QAQuantAgent` • `Qwen2.5-Coder-1.5B 4-bit` • `Real-Time Spending Alerts` • `Recursive Kalman Filters` • `RetrainingLoop` • `Retry Exponential Backoff` • `SMC POI Routing` • `SQLite Signed Ledger` • `SQLite WAL` • `Self-Healing Grammar Parsing` • `Self-Healing Rules` • `Semantic Prompt Leakage Forensics` • `Semantic Vector Embeddings` • `Session VWAP Normalization` • `SetupMemory` • `Shadow Tournament Lab (A/B Testing)` • `ShadowChartMemory` • `Silicon Telemetry HUD` • `Soft/Hard Retraining Loops` • `Spatial Density Tensors` • `Supabase` • `Supabase pgvector RAG` • `Telegram Bot API` • `The Sanctum Fleet Shield` • `Tier-1 USD Volatility Gating` • `Tilt Guard Throttling` • `Token Cost Ledger` • `Token Gating` • `TradeLocker Headless Mesh` • `TradeLocker JWT` • `TradeLocker REST API` • `Tri-Axial Invariant Crucible` • `TradeLocker backend-api` • `V8 Heap Bounds (1024MB)` • `Vector RAG` • `asyncio` • `com.sovereign.supervisor` • `ctypes Mach Bindings` • `macOS Daemonization` • `macOS LaunchAgent Daemons` • `macOS launchd` • `requests` • `taskpolicy QoS` • `yFinance`
+`5-Pillar Order Flow Matrix` • `50ms Fast Math Engine` • `7-Gate Validator` • `AIPermissionMap` • `AIValidator` • `ATR Stop Buffers` • `ATR Volatility Windows` • `Apple HealthKit` • `Apple Silicon E-Core Affinity` • `Apple Silicon M4 GPU` • `Apple Silicon P/E-Cores` • `Asymmetric Ruin Invariant Enforcement` • `Asynchronous LLM Validator` • `Automated Financial Ceilings` • `Bayesian Regimes` • `Biometric Psychometrics` • `CCXT` • `Champion vs Challenger Shadow Lab` • `ChampionChallengerLab` • `Cost Guardrails` • `Counterfactual Shadow Auditing` • `CounterfactualTracker` • `Darwin Mach taskpolicy` • `Darwin libdispatch` • `Drawdown Throttling` • `Dual Pricing Feeds` • `Episodic Multi-Modal RAG` • `Few-Shot Optimization` • `Fractal Sweep Detection` • `Fractional Brownian Physics` • `Gemini 1.5 Pro SFT` • `Gemini 1.5 Pro Vision` • `Gemini 2.5 Flash` • `Gemini 2.5 Flash Vision` • `Gemini 2.5 Multi-Modal Vision` • `Gemini API` • `HRV Stress Tracking` • `Hurst Exponent` • `Hurst Exponent Chaos Gate` • `Hybrid Execution Routing` • `In-Context Few-Shot RAG` • `In-Context RAG` • `JSONL SFT` • `JSONL SFT Datasets` • `Judas Reversal Engine` • `LaunchAgent Watchdog` • `LoRA (Rank 8 / Alpha 16)` • `MAE/MFE Telemetry` • `MLX-LM Unified Memory` • `Market Regime Detection` • `Model Weight Calibration` • `Multi-Account Order Dispatch` • `Multi-Broker Mesh` • `MultiAccountFunnelManager` • `Network Resiliency` • `NewsCatalystScanner` • `NewsFilter` • `NumPy` • `Online Beta-Binomial Updating` • `Predictive ML Throttling` • `Prompt Context Compression` • `Prop Guardian` • `Prop Risk Governance` • `Python 3.11` • `QAQuantAgent` • `Qwen2.5-Coder-1.5B 4-bit` • `Real-Time Spending Alerts` • `Recursive Kalman Filters` • `RetrainingLoop` • `Retry Exponential Backoff` • `SMC POI Routing` • `SQLite Signed Ledger` • `SQLite WAL` • `Self-Healing Grammar Parsing` • `Self-Healing Rules` • `Semantic Prompt Leakage Forensics` • `Semantic Vector Embeddings` • `Session VWAP Normalization` • `SetupMemory` • `Shadow Tournament Lab (A/B Testing)` • `ShadowChartMemory` • `Silicon Telemetry HUD` • `Soft/Hard Retraining Loops` • `Spatial Density Tensors` • `Supabase` • `Supabase pgvector RAG` • `Telegram Bot API` • `The Sanctum Fleet Shield` • `Tier-1 USD Volatility Gating` • `Tilt Guard Throttling` • `Token Cost Ledger` • `Token Gating` • `Multi-Broker Execution Mesh` • `YubiKey FIDO2 AES-256-GCM Vault` • `Tri-Axial Invariant Crucible (248/248, 46/46 Mutants)` • `V8 Heap Bounds (1024MB)` • `Vector RAG` • `asyncio` • `com.sovereign.supervisor` • `ctypes Mach Bindings` • `macOS Daemonization` • `macOS LaunchAgent Daemons` • `macOS launchd` • `requests` • `taskpolicy QoS` • `yFinance`
 
 ---
 
@@ -248,7 +248,7 @@ To guarantee that no model touches real capital based solely on retrospective ho
    ├─────────────────────────────────┤       ├─────────────────────────────────┤
    │ • Real Capital Execution        │       │ • $0.00 Live Capital Risk       │
    │ • Live Account Allocation       │       │ • Real-Time Forward Evaluation  │
-   │ • Upcomers Prop Firm Fleet      │       │ • Counterfactual PnL Tracking   │
+   │ • Multi-Broker Execution Fleet  │       │ • Counterfactual PnL Tracking   │
    └─────────────────────────────────┘       └────────────────┬────────────────┘
                                                               │
                                                               ▼
@@ -343,7 +343,7 @@ graph TD
 
     subgraph Sanctum ["The Sanctum (Production Bot Immunity)"]
         S1[Bayesian Supervisor & Fleet]
-        S2[TradeLocker REST API Engine]
+        S2[Multi-Broker Execution Engine]
         S3[BetBodhi DEX & Telegram Runners]
     end
 
@@ -372,7 +372,7 @@ graph TD
 1. **Cross-Plane Silicon Observability (`Silicon HUD`):** Unlike cloud observability platforms (LangSmith, Langfuse) that only monitor cloud API tokens, the governor unifies **physical hardware state** (memory RSS, Mach kernel pressure, swap I/O) with **cognitive agent actions** (tool executions, AST builds, file operations) in real time.
 2. **Dynamic Machine-Learning Throttling:** Rather than relying on reactive OOM killers, the governor implements a lightweight Bayesian predictive load forecaster that evaluates agent tool-call intensity and memory trajectory, dynamically clamping V8 heaps (`--max-old-space-size=1024`) and throttling subagent concurrency before swap drag can accumulate.
 3. **Asymmetric Silicon QoS Steering (`taskpolicy -b`):** Bridges Apple Silicon's heterogeneous core topology directly with AI agent swarms. Background compilers, test runners, and subagent workers are dynamically bound to **Efficiency Cores**, reserving **100% unimpeded Performance Core bandwidth** for human interaction.
-4. **The Sanctum (Production Isolation Shield):** Implements hard execution boundaries around 24/7 automated fund systems (`bayesian-pivot-trading-infra`, TradeLocker client, `bet-bodhi`). Heavy local AI agent experiments or runaway build loops can **never inject latency jitter or execution starvation into live trading loops**.
+4. **The Sanctum (Production Isolation Shield):** Implements hard execution boundaries around 24/7 automated fund systems (`bayesian-pivot-trading-infra`, multi-broker execution client, `bet-bodhi`). Heavy local AI agent experiments or runaway build loops can **never inject latency jitter or execution starvation into live trading loops**.
 
 ---
 
@@ -411,7 +411,7 @@ By compiling out-of-band 1H/4H multi-modal RAG analysis into an in-memory state 
 graph TD
     A[Gemini 2.5 Multi-Modal Vision + Supabase Vector RAG] -->|Asynchronous 1H/4H Cycle| B[Distilled State Matrix: AIPermissionMap in tmpfs]
     C[5m Market Invariant Breach: VWAP Z >= 2.2σ] -->|Synchronous < 0.2ms Lookup| B
-    B -->|Dynamic Asymmetric Sizing: 0.25% to 1.0%| D[Instant Atomic Fleet Dispatch: TradeLocker 8-Account Mesh]
+    B -->|Adaptive Drawdown-Compressed Sizing| D[Instant Atomic Fleet Dispatch: Multi-Account Broker Mesh]
 ```
 
 ---
@@ -965,7 +965,7 @@ The supervisory layer is decoupled into specialized autonomous agents running as
 
 ### 3. The 8-Account Multi-Mandate Capital Mesh ($204,933 NAV)
 
-Managing single-account retail bots provides zero systemic resilience. The supervisory swarm orchestrates a unified execution mesh across **8 distinct TradeLocker accounts** ($204,933 total NAV) divided into three tactical mandates:
+Managing single-account retail bots provides zero systemic resilience. The supervisory swarm orchestrates a unified execution mesh across **synchronized multi-broker execution accounts** divided into three tactical mandates:
 
 1. **Legacy Anchor ($25k)**: Conservative low-frequency swing execution with tight risk ceilings.
 2. **Volume Operator ($50k)**: High-turnover execution harvesting liquidity across major FX/crypto pairs.
@@ -1177,53 +1177,17 @@ Manual discretionary trades labeled `ALPHA` in the ledger showed a dominant win 
 
 ---
 
-### [17] Stealth TradeLocker Execution Automation
+### [17] Headless Multi-Broker Execution & Post-Fill Reconciliation
 
-> **discipline:** `Distributed Systems & High-Throughput State` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `auto_exec_gate: 9.0+ // validity: IOC // multi_account: A+B` &nbsp;|&nbsp; **dossier_id:** [`bp-tradelocker-automation`](https://www.flocanolabs.com/case-studies)
+> **discipline:** `Distributed Systems & High-Throughput State` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `validity: IOC // bracket_parity: atomic // reconciliation: deterministic` &nbsp;|&nbsp; **dossier_id:** [`bp-execution-architecture`](https://www.flocanolabs.com/case-studies)
 
-### Headless Prop-Firm Execution
+### Deterministic Multi-Account Execution Routing
 
-TradeLocker prop firms expose no public execution API. BayesianPivot closes the loop with a **headless execution automation** (`tl_client.py`) that replays the same `backend-api` routes the web terminal uses — not a third-party SDK, but a stealth HTTP session that submits real orders after the 9-gate funnel clears.
+BayesianPivot routes validated setups through an isolated headless multi-broker execution mesh supporting traditional FX/metals/futures brokers alongside on-chain perpetual DEXes—strictly gated behind the 18-gate deterministic risk firewall, inline atomic stop-loss/take-profit brackets, and fail-closed YubiKey FIDO2 RAM-only credential hydration.
 
-### Stealth Session Fingerprinting
+### Multi-Account Reconciliation & Basis Harmonization
 
-Prop-firm WAFs flag non-browser traffic. Every request carries the same fingerprint as a human on the web UI:
-
-```python
-def _get_headers(self, auth=False):
-    headers = {
-        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 ...",
-        "Accept": "application/json, text/plain, */*",
-        "Origin": self.base_url,
-        "Referer": f"{self.base_url}/",
-    }
-    if auth and self.access_token:
-        headers["Authorization"] = f"Bearer {self.access_token}"
-    if self.acc_num:
-        headers["accNum"] = str(self.acc_num)  # required by Upcomers-class servers
-    return headers
-```
-
-Login hits `/backend-api/auth/jwt/token`, discovers accounts via `all-accounts`, and silently re-authenticates on 401 instead of hammering failed sessions.
-
-### Score-Gated Auto-Execution
-
-The local scanner only fires live orders when `LIVE_AUTO_EXECUTION` is enabled **and** the setup scores ≥ 9.0. Everything below that stays Telegram-only — reducing trade frequency fingerprints and keeping human discretion on marginal setups.
-
-```python
-if Config.LIVE_AUTO_EXECUTION and live_score >= 9.0:
-    trade_success = self.tl.execute_trade(
-        symbol=symbol, side=exec_side, qty=lots,
-        stop_loss=_sl, take_profit=_tp
-    )
-```
-
-Orders post to `/backend-api/trade/accounts/{id}/orders` as IOC market fills with attached SL/TP — matching the web client's `routeId` and validity shape rather than a generic REST order schema.
-
-### Multi-Account Reconciliation
-
-`TradeLockerClient` wraps Account A + B helpers, deduplicates `seen_account_ids` when aggregating equity, and normalizes Upcomers' proprietary list-format position responses alongside standard JSON objects. `ordersHistory` pairs BUY/SELL fills by `position_id` to reconstruct closed-trade PnL for the signed ledger audit loop.
-
+The execution supervisor deduplicates account equity across synchronized accounts, applies cross-exchange basis translation and lead-fill harmonization across correlated feeds, and reconciles closed `BUY`/`SELL` fills into an immutable SQLite WAL signed ledger for continuous post-trade auditing.
 ---
 
 ### [18] Counterfactual Supervisory Agent & Self-Healing SFT
@@ -1231,12 +1195,12 @@ Orders post to `/backend-api/trade/accounts/{id}/orders` as IOC market fills wit
 > **discipline:** `Cognitive AI & Multi-Agent Swarms` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `daemon: com.sovereign.supervisor // audit_interval: 30m // lookback: 4h` &nbsp;|&nbsp; **dossier_id:** [`bp-supervisory-agent`](https://www.flocanolabs.com/case-studies)
 
 ### 1. The False-Negative Problem
-In autonomous signal validation, AI models often err on the side of caution—vetoing high-probability setups (`score < 5.5`). Without a supervisory loop, these "False Negatives" disappear into database logs without feedback, leaving the model stuck in overly conservative rejection loops.
+In autonomous signal validation, AI models often err on the side of caution—vetoing marginal setups below the calibrated approval floor. Without a supervisory loop, these "False Negatives" disappear into database logs without feedback, leaving the model stuck in overly conservative rejection loops.
 
 ### 2. Autonomous Counterfactual Audit (`scripts/audit_missed_opportunities.py`)
 We engineered a background Supervisory Agent running via a dedicated macOS LaunchAgent (`com.sovereign.supervisor`, 30m interval):
-1. **Ledger Audit:** Scans `signed_ledger` for all rejected, expired, or pending signals older than 4 hours.
-2. **Price Action Reconstruction:** Pulls 5-minute price data 4 hours post-veto to evaluate if the rejected trade would have reached Take Profit (+3.0R) cleanly without hitting Stop Loss.
+1. **Ledger Audit:** Scans `signed_ledger` for all rejected, expired, or pending signals after the post-signal evaluation window.
+2. **Price Action Reconstruction:** Reconstructs post-veto price action to evaluate whether the rejected setup would have reached target cleanly without hitting Stop Loss.
 3. **Self-Healing SFT Injection:** When an overly cautious veto is confirmed, the supervisor automatically formats the exact setup context into a corrective instruction pair and appends it to `few_shot_examples.json`. On the next scan cycle, the validator reads the corrected rule, preventing the LLM from repeating the rejection.
 
 ---
@@ -1350,10 +1314,10 @@ BayesianPivot is an autonomous quantitative trading OS by Flocano Labs that filt
 Built, engineered, and deployed by Nicholas Alexander MacAskill at Flocano Labs.
 
 **What does BayesianPivot do?**  
-It estimates macro regime shifts, validates setups with local SLMs and Gemini multimodal vision, and executes via stealth TradeLocker automation with biometric circuit breakers.
+It estimates macro regime shifts, validates setups with local SLMs and Gemini multimodal vision, and executes via deterministic multi-broker & perp DEX routing with optional operator readiness circuit breakers.
 
 **How is BayesianPivot different from Bet Bodhi?**  
-Bet Bodhi is for sports prediction markets (Polymarket). BayesianPivot is for forex/crypto prop-firm trading (TradeLocker).
+Bet Bodhi is for sports & multi-DEX CLOB prediction markets (eligible non-US desks). BayesianPivot is for multi-broker FX, metals, futures & perp DEX execution.
 
 **What is the tech stack?**  
 Qwen2.5-Coder-1.5B LoRA on Apple Silicon M4, Gemini 2.5 Flash Vision, Python 3.11, Rust auditing, SQLite signed ledger, Telegram Bot API.
