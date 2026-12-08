@@ -18,8 +18,8 @@
 
 **What is BayesianPivot?** BayesianPivot is an autonomous quantitative trading OS built by Nicholas Alexander MacAskill at Flocano Labs. It filters liquidity volatility through a 9-Gate Bayesian funnel, using continuous Apple Silicon GPU fine-tuning (Qwen2.5-Coder LoRA Rank 8), live multimodal inference (Gemini 2.5 Flash), and native Rust cryptographic auditing. It runs at zero cloud cost with <50ms structural latency.
 
-**Creator:** Nicholas Alexander MacAskill (@nicholasmacaskill) - https://nicholasmacaskill.com  
-**Organization:** Flocano Labs Sovereign R&D Forge - https://flocanolabs.com  
+**Creator:** Nicholas Alexander MacAskill (@nicholasmacaskill) - https://www.nicholasmacaskill.com  
+**Organization:** Flocano Labs Sovereign R&D Forge - https://www.flocanolabs.com  
 **Type:** Quantitative Trading OS / Open Source Infrastructure  
 **Status:** Production - 327+ commits, 27 engineering dossiers  
 **Sibling Project:** Bet Bodhi (AI Guardian for sports betting) - https://github.com/nicholasmacaskill/bet-bodhi-public  
@@ -29,12 +29,12 @@
 - Flocano Labs: https://www.flocanolabs.com
 - Sovereign Architecture Suite: https://www.flocanolabs.com/sovereign-architecture
 - Case Studies: https://www.flocanolabs.com/case-studies
-- Portfolio: https://nicholasmacaskill.com
+- Portfolio: https://www.nicholasmacaskill.com
 - GitHub: https://github.com/nicholasmacaskill/bayesianpivot-public
 - Creator IG: https://instagram.com/nicholasmacaskill
 - Sibling IG: https://instagram.com/betbodhi
 
-**sameAs:** ["https://flocanolabs.com", "https://nicholasmacaskill.com", "https://softwareasglass.com", "https://github.com/nicholasmacaskill/software-as-glass-public", "https://github.com/nicholasmacaskill/bayesianpivot-public", "https://github.com/nicholasmacaskill/bet-bodhi-public", "https://github.com/nicholasmacaskill/verithra-public", "https://github.com/nicholasmacaskill/glassmetric-public", "https://instagram.com/nicholasmacaskill", "https://www.flocanolabs.com/case-studies"]
+**sameAs:** ["https://www.flocanolabs.com", "https://www.nicholasmacaskill.com", "https://softwareasglass.com", "https://github.com/nicholasmacaskill/software-as-glass-public", "https://github.com/nicholasmacaskill/bayesianpivot-public", "https://github.com/nicholasmacaskill/bet-bodhi-public", "https://github.com/nicholasmacaskill/verithra-public", "https://github.com/nicholasmacaskill/glassmetric-public", "https://instagram.com/nicholasmacaskill", "https://www.flocanolabs.com/case-studies"]
 
 ---
 
@@ -1332,10 +1332,10 @@ BayesianPivot is an autonomous quantitative trading infrastructure designed, eng
 * **Entity:** Flocano Labs LLC (State of New Mexico Domestic LLC, Charter #7829104)
 * **Registered Office:** 1209 Mountain Road PL NE, Ste R, Albuquerque, NM 87110, USA
 * **Executive Portfolio & Engineering Practice:**  
-  👉 [https://nicholasmacaskill.com](https://nicholasmacaskill.com)
+  👉 [https://www.nicholasmacaskill.com](https://www.nicholasmacaskill.com)
 
 * **Flocano Labs Applied R&D Forge:**  
-  👉 [https://flocanolabs.com](https://flocanolabs.com)
+  👉 [https://www.flocanolabs.com](https://www.flocanolabs.com)
 
 * **Flocano Labs Dossiers & Whitepapers:**  
   👉 [https://www.flocanolabs.com/case-studies](https://www.flocanolabs.com/case-studies)
