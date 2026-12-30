@@ -6,12 +6,12 @@
     "EXTERNAL_CI_CORPUS"
   ],
   "githubRepository": "nicholasmacaskill/bayesianpivot-public",
-  "githubRunId": "52837334169",
-  "githubRunUrl": "https://github.com/nicholasmacaskill/bayesianpivot-public/actions/runs/52837334169",
-  "commitSha": "021b1214f809fe8ef22763d24f45cedabd692dba",
+  "githubRunId": "52862831238",
+  "githubRunUrl": "https://github.com/nicholasmacaskill/bayesianpivot-public/actions/runs/52862831238",
+  "commitSha": "40e2d231464995adc3f7d1a32e616b460c27bd24",
   "runnerOs": "linux-x64 (Linux)",
   "nodeVersion": "v22.24.0",
-  "timestampUtc": "2026-12-30T20:50:26.263Z",
+  "timestampUtc": "2026-12-30T23:33:21.845Z",
   "externalInputs": [
     {
       "kind": "tri-axial-fault-injection-and-mutation-meta-test",
@@ -25,7 +25,7 @@
     "mutantsKilled": "8/8 (100%)",
     "nakedOrderLeakagePct": 0,
     "rebootWalPersistenceVerified": true,
-    "elapsedMs": 2.34,
+    "elapsedMs": 1.92,
     "mutantKillMatrix": [
       {
         "mutant": "disableNanGuard",
@@ -89,5 +89,5 @@
     "Crucible fault injection proves deterministic pre-execution firewall and reboot-persistent WAL drawdown invariants under simulated faults, but cannot eliminate exogenous venue outages, exchange matching-engine halts, or extreme slippage gaps beyond stop-loss fill prices."
   ],
   "reproduceCommand": "git clone https://github.com/nicholasmacaskill/bayesianpivot-public.git && cd bayesianpivot-public/verification && node suite-2b-3d-crucible-fault-injection.mjs",
-  "receiptSha256": "ff489a29c1016e6f47b71faf44b0d728a704b778e15ff95d2b83a43b8a7da1c5"
+  "receiptSha256": "349e8a920e55b95ba1a5ab0371f1392e999fc888f73cafe97d9d91f1d2cc19ed"
 }

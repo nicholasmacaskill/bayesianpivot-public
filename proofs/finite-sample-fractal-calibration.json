@@ -6,18 +6,18 @@
     "HOSTILE_CHAOS_SIMULATION"
   ],
   "githubRepository": "nicholasmacaskill/bayesianpivot-public",
-  "githubRunId": "52837334169",
-  "githubRunUrl": "https://github.com/nicholasmacaskill/bayesianpivot-public/actions/runs/52837334169",
-  "commitSha": "021b1214f809fe8ef22763d24f45cedabd692dba",
+  "githubRunId": "52862831238",
+  "githubRunUrl": "https://github.com/nicholasmacaskill/bayesianpivot-public/actions/runs/52862831238",
+  "commitSha": "40e2d231464995adc3f7d1a32e616b460c27bd24",
   "runnerOs": "linux-x64 (Linux)",
   "nodeVersion": "v22.24.0",
-  "timestampUtc": "2026-12-30T20:50:26.220Z",
+  "timestampUtc": "2026-12-30T23:33:21.795Z",
   "externalInputs": [
     {
       "sourceName": "Coinbase Public BTC-USD Daily Candles",
       "sourceUrl": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400",
       "barsFetched": 350,
-      "rawSeriesSha256": "021f2664850d9d42282ffe0a0057785a2fbe11cdcc4f4e2a4ac37acccec86b45"
+      "rawSeriesSha256": "b6e4a86a1bff9269c90d8ad92cb589724e6f1d89a5d4be0762dbb9143f860ce3"
     },
     {
       "kind": "brownian-monte-carlo",
@@ -36,12 +36,12 @@
     "publicMarketUnbiasedHurst": 0.5117,
     "publicMarketBiasDelta": 0.0201,
     "publicBarsAnalyzed": 350,
-    "elapsedMs": 234.7
+    "elapsedMs": 221.4
   },
   "observedFailureBoundaries": [
     "Strict Math-vs-Alpha Air-Gap: This public CI harness independently verifies the published statistical mechanics primitives (Anis-Lloyd finite-sample bias correction, 100,000-trial permutation Monte Carlo, Wilson 95% bounds, and 5-seed bagging Brier variance reduction) on uncurated public daily OHLCV feeds — it intentionally excludes proprietary intraday entry thresholds, broker routing, and live alpha signals.",
     "Public daily crypto/equity volatility clustering confirms statistical regime non-stationarity, not future trading profitability; live forward expectancy requires pre-registered out-of-sample commit-reveal tracking."
   ],
   "reproduceCommand": "git clone https://github.com/nicholasmacaskill/bayesianpivot-public.git && cd bayesianpivot-public/verification && node suite-2a-public-math-invariants.mjs",
-  "receiptSha256": "659e78fff6f0121817b87abc8d3237706c3ecac69fae4d9e17cf876b21c8247d"
+  "receiptSha256": "317b721b18a5e6f89a4b3bd08e108ecdcf37f144937fe958aa5757ab65799101"
 }
