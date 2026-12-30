@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "1.0.0",
+  "dossierId": "sovereign-3d-crucible-matrix",
+  "provenanceTier": [
+    "HOSTILE_CHAOS_SIMULATION",
+    "EXTERNAL_CI_CORPUS"
+  ],
+  "githubRepository": "nicholasmacaskill/bayesianpivot-public",
+  "githubRunId": "52837334169",
+  "githubRunUrl": "https://github.com/nicholasmacaskill/bayesianpivot-public/actions/runs/52837334169",
+  "commitSha": "021b1214f809fe8ef22763d24f45cedabd692dba",
+  "runnerOs": "linux-x64 (Linux)",
+  "nodeVersion": "v22.24.0",
+  "timestampUtc": "2026-12-30T20:50:26.263Z",
+  "externalInputs": [
+    {
+      "kind": "tri-axial-fault-injection-and-mutation-meta-test",
+      "mutantsInjected": 8,
+      "invariantsChecked": 8
+    }
+  ],
+  "metrics": {
+    "baselineInvariantsPassed": "8/8 (100.0%)",
+    "mutantsInjected": 8,
+    "mutantsKilled": "8/8 (100%)",
+    "nakedOrderLeakagePct": 0,
+    "rebootWalPersistenceVerified": true,
+    "elapsedMs": 2.34,
+    "mutantKillMatrix": [
+      {
+        "mutant": "disableNanGuard",
+        "killed": true,
+        "caughtBy": [
+          "nan_tensor_blocked"
+        ]
+      },
+      {
+        "mutant": "disableNakedOrderGuard",
+        "killed": true,
+        "caughtBy": [
+          "inverted_bracket_blocked"
+        ]
+      },
+      {
+        "mutant": "disableStaleTickGuard",
+        "killed": true,
+        "caughtBy": [
+          "stale_tick_blocked"
+        ]
+      },
+      {
+        "mutant": "disableDrawdownRuler",
+        "killed": true,
+        "caughtBy": [
+          "reboot_persistent_drawdown_ruler_blocks"
+        ]
+      },
+      {
+        "mutant": "disableCorrelationMutex",
+        "killed": true,
+        "caughtBy": [
+          "correlation_mutex_blocks_duplicate"
+        ]
+      },
+      {
+        "mutant": "disableQtyCap",
+        "killed": true,
+        "caughtBy": [
+          "qty_cap_blocked"
+        ]
+      },
+      {
+        "mutant": "disableIdempotencyGuard",
+        "killed": true,
+        "caughtBy": [
+          "missing_idempotency_blocked"
+        ]
+      },
+      {
+        "mutant": "disableWalRestore",
+        "killed": true,
+        "caughtBy": [
+          "reboot_persistent_drawdown_ruler_blocks"
+        ]
+      }
+    ]
+  },
+  "observedFailureBoundaries": [
+    "Crucible fault injection proves deterministic pre-execution firewall and reboot-persistent WAL drawdown invariants under simulated faults, but cannot eliminate exogenous venue outages, exchange matching-engine halts, or extreme slippage gaps beyond stop-loss fill prices."
+  ],
+  "reproduceCommand": "git clone https://github.com/nicholasmacaskill/bayesianpivot-public.git && cd bayesianpivot-public/verification && node suite-2b-3d-crucible-fault-injection.mjs",
+  "receiptSha256": "ff489a29c1016e6f47b71faf44b0d728a704b778e15ff95d2b83a43b8a7da1c5"
+}

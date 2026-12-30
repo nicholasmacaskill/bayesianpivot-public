@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "1.0.0",
+  "dossierId": "bagged-mlx-inference-counterfactual-model-governance",
+  "provenanceTier": [
+    "EXTERNAL_CI_CORPUS",
+    "HOSTILE_CHAOS_SIMULATION"
+  ],
+  "githubRepository": "nicholasmacaskill/bayesianpivot-public",
+  "githubRunId": "52837334169",
+  "githubRunUrl": "https://github.com/nicholasmacaskill/bayesianpivot-public/actions/runs/52837334169",
+  "commitSha": "021b1214f809fe8ef22763d24f45cedabd692dba",
+  "runnerOs": "linux-x64 (Linux)",
+  "nodeVersion": "v22.24.0",
+  "timestampUtc": "2026-12-30T20:50:26.221Z",
+  "externalInputs": [
+    {
+      "sourceName": "Coinbase Public BTC-USD Daily Candles",
+      "sourceUrl": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400",
+      "barsFetched": 350,
+      "rawSeriesSha256": "021f2664850d9d42282ffe0a0057785a2fbe11cdcc4f4e2a4ac37acccec86b45"
+    },
+    {
+      "kind": "brownian-monte-carlo",
+      "paths": 1000,
+      "windowSize": 32,
+      "permutationTrials": 100000
+    }
+  ],
+  "metrics": {
+    "ensembleSeeds": 5,
+    "singleModelBrierScore": 0.23621,
+    "bagged5SeedBrierScore": 0.23068,
+    "brierErrorReductionPct": 2.34,
+    "highEpistemicVarianceQuarantined": 178,
+    "samplesEvaluated": 400,
+    "elapsedMs": 234.7
+  },
+  "observedFailureBoundaries": [
+    "Strict Math-vs-Alpha Air-Gap: This public CI harness independently verifies the published statistical mechanics primitives (Anis-Lloyd finite-sample bias correction, 100,000-trial permutation Monte Carlo, Wilson 95% bounds, and 5-seed bagging Brier variance reduction) on uncurated public daily OHLCV feeds — it intentionally excludes proprietary intraday entry thresholds, broker routing, and live alpha signals.",
+    "Public daily crypto/equity volatility clustering confirms statistical regime non-stationarity, not future trading profitability; live forward expectancy requires pre-registered out-of-sample commit-reveal tracking.",
+    "Apple Silicon Metal (<1ms) unified-memory inference latency requires local Apple Silicon hardware; this Ubuntu Linux runner independently verifies the 5-seed ensemble Brier variance reduction and epistemic quarantine mathematics."
+  ],
+  "reproduceCommand": "git clone https://github.com/nicholasmacaskill/bayesianpivot-public.git && cd bayesianpivot-public/verification && node suite-2a-public-math-invariants.mjs",
+  "receiptSha256": "420061f37eac714a08f02ace9613d466854e7bf0fb8b4c679d14bfffdff48e68"
+}

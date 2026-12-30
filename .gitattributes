@@ -1,0 +1,4 @@
+verification/** linguist-vendored
+proofs/** linguist-generated
+*.mjs linguist-detectable=false
+*.py linguist-detectable=true
