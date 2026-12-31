@@ -9,7 +9,8 @@
   <a href="https://www.bayesianpivot.com">bayesianpivot.com</a> &nbsp;·&nbsp;
   <a href="https://www.flocanolabs.com/sovereign-architecture">Sovereign Architecture</a> &nbsp;·&nbsp;
   <a href="https://www.flocanolabs.com/case-studies?project=bayesian-pivot">Engineering Dossiers</a> &nbsp;·&nbsp;
-  <a href="https://doi.org/10.5281/zenodo.25813033">CERN DOI 10.5281/zenodo.25813033</a>
+  <a href="https://doi.org/10.5281/zenodo.25813033">CERN DOI 25813033</a> &nbsp;·&nbsp;
+  <a href="https://doi.org/10.5281/zenodo.25819239">CERN DOI 25819239</a>
 </p>
 <!-- FLOCANO-BRAND-HERO-END -->
 
@@ -20,7 +21,8 @@
 > **Classification:** `sovereign_system` &nbsp;|&nbsp; **sys_id:** `FL-BP-01` &nbsp;|&nbsp; **License:** MIT
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![CERN Zenodo DOI](https://img.shields.io/badge/CERN%20DOI-10.5281%2Fzenodo.25813033-0F766E.svg)](https://doi.org/10.5281/zenodo.25813033)
+[![CERN DOI: Bounded Agency](https://img.shields.io/badge/CERN%20DOI-10.5281%2Fzenodo.25813033-0F766E.svg)](https://doi.org/10.5281/zenodo.25813033)
+[![CERN DOI: Modeling Breakdown](https://img.shields.io/badge/CERN%20DOI-10.5281%2Fzenodo.25819239-0F766E.svg)](https://doi.org/10.5281/zenodo.25819239)
 [![CI: Sigstore Verified](https://img.shields.io/badge/GitHub%20CI-Sigstore%20Attested-10B981.svg)](https://github.com/nicholasmacaskill/bayesianpivot-public/actions)
 [![Language: Python](https://img.shields.io/badge/Language-Python-3776AB.svg)](src/anis_lloyd_hurst.py)
 [![Hardware: Apple Silicon MLX](https://img.shields.io/badge/Hardware-Apple_Silicon_MLX-0EA5E9.svg)](https://www.bayesianpivot.com)
@@ -75,7 +77,7 @@ cd verification && node suite-2a-public-math-invariants.mjs && node suite-2b-3d-
 | Primary Systems Thesis · Containment Architecture | Companion Signal Thesis · Computational Phenomenology |
 | :---: | :---: |
 | [![Bounded Agency — Four-Plane Two-Tier Containment Topology](https://www.flocanolabs.com/assets/essays/bounded-agency-hero.png)](https://www.flocanolabs.com/bounded-agency-containing-probabilistic-software) | [![Modeling Breakdown — Dual-Law Phase Inversion (C_prot vs. POI)](https://www.flocanolabs.com/assets/essays/modeling-breakdown-hero.png)](https://www.flocanolabs.com/modeling-breakdown-computational-phenomenology) |
-| **[Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/bounded-agency-containing-probabilistic-software)**<br/>**CERN DOI:** [`10.5281/zenodo.25813033`](https://doi.org/10.5281/zenodo.25813033)<br/>Documents Plane I Darwin Mach `taskpolicy` QoS (`-97.6%` swap debt) and Plane III statistical calibration (`Anis-Lloyd` finite-sample fractal correction & `100,000`-draw permutation null gates). | **[Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/modeling-breakdown-computational-phenomenology)**<br/>Formalizes dual-process System 1 (`<0.2ms`) + local Apple Silicon MLX tensor phenomenology, `C_prot(k)` vs. Pain Overextension Index (`POI`), and the `+569.67 R` Anti-Suffocation ablation across 209,670 continuous intraday candles. |
+| **[Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/bounded-agency-containing-probabilistic-software)**<br/>**CERN DOI:** [`10.5281/zenodo.25813033`](https://doi.org/10.5281/zenodo.25813033)<br/>Documents Plane I Darwin Mach `taskpolicy` QoS (`-97.6%` swap debt) and Plane III statistical calibration (`Anis-Lloyd` finite-sample fractal correction & `100,000`-draw permutation null gates). | **[Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/modeling-breakdown-computational-phenomenology)**<br/>**CERN DOI:** [`10.5281/zenodo.25819239`](https://doi.org/10.5281/zenodo.25819239)<br/>Formalizes dual-process System 1 (`<0.2ms`) + local Apple Silicon MLX tensor phenomenology, `C_prot(k)` vs. Pain Overextension Index (`POI`), and the `+569.67 R` Anti-Suffocation ablation across 209,670 continuous intraday candles. |
 
 * **Verification Engine Monograph:** [*InvarLoop: Six-Plane Closed-Loop Verification, One-Way Glass AST Immune Memory, and Hardware-Contained Execution*](https://www.invarloop.com) — **CERN DOI:** [`10.5281/zenodo.25814758`](https://doi.org/10.5281/zenodo.25814758)
 
